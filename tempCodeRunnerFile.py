@@ -1,0 +1,2 @@
+
+            result.append(num // i)
